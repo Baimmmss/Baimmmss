@@ -1,13 +1,22 @@
-### Hi there 👋
-EL Pecut AI
+### Halo👋
 
+I'm **Baim**, a student at an IT & Networking-focused boarding school in Indonesia. I like building small, fast tools — and the ones that make people go mind blowed.
 
-I'm **Baim**, a developer who likes building small, fast tools. Right now that's [MiniWin](https://github.com/Baimmmss/MiniWin), an Android app written in Java that opens apps and websites in small floating windows over other apps.
+I work across different areas of development, from crafting modern web experiences with Astro, React, and Tailwind CSS to building native applications and command-line tools with Java and Rust.
 
-On the web side I build sites with Astro, React and Tailwind. You can see some of that on my [portfolio](https://baims-portos.vercel.app/).
+Check out my [portfolio](https://baims-portos.vercel.app/).
 
+<img src="https://skillicons.dev/icons?i=ts,react,astro,tailwind,swift,rust,java&theme=dark" height="32" alt="TypeScript, React, Astro, Tailwind, Swift, Rust, Java" />
 
-<img src="https://skillicons.dev/icons?i=ts,react,swift,rust,java&theme=dark" height="32" alt="TypeScript, React, Swift, Rust, Java" />
+### Stats
 
-
-[![My YouTube Music playlist: ayyyoooooooo](https://img.shields.io/badge/YouTube%20Music-ayyyoooooooo-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white&labelColor=212121)](https://music.youtube.com/playlist?list=PLmf2B0EYjmcTCEkj7uh2qaE6E6awoW9Im)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Baimmmss&show_icons=true&theme=dark&hide_border=true&bg_color=00000000" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Baimmmss&show_icons=true&hide_border=true&bg_color=00000000" alt="Baim's GitHub stats" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Baimmmss&theme=dark&hide_border=true&background=00000000" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Baimmmss&hide_border=true&background=00000000" alt="Baim's GitHub streak" height="165" />
+  </picture>
+</div>
