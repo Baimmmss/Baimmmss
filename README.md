@@ -16,7 +16,7 @@ Check out my [portfolio](https://baims-portos.vercel.app/).
     <img src="https://github-readme-stats.vercel.app/api?username=Baimmmss&show_icons=true&hide_border=true&bg_color=00000000" alt="Baim's GitHub stats" height="165" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Baimmmss&theme=dark&hide_border=true&background=00000000" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Baimmmss&hide_border=true&background=00000000" alt="Baim's GitHub streak" height="165" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Baimmmss/Baimmmss/output/streak-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Baimmmss/Baimmmss/output/streak-light.svg" alt="Baim's GitHub streak" height="165" />
   </picture>
 </div>

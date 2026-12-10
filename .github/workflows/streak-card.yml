@@ -1,0 +1,28 @@
+name: streak-card
+
+on:
+  schedule:
+    - cron: "47 */6 * * *"  # every 6 hours, incl. 16:47 UTC right after the streak saver
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/streak_card.py test
+      - run: python3 .github/streak_card.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_USER: Baimmmss
+      - name: Publish to the output branch
+        # Images live on a separate branch so the bot never shows up as a contributor on main.
+        run: |
+          mkdir out && mv streak-*.svg out/ && cd out
+          git init -q -b output
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898729+github-actions[bot]@users.noreply.github.com" commit -qm "streak card"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
