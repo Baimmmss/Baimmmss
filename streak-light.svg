@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 495 195' width='495' height='195'>
+<mask id='ring'><rect width='495' height='195' fill='white'/><circle cx='247.5' cy='32' r='13' fill='black'/></mask>
+<line x1='165' y1='28' x2='165' y2='170' stroke='#E4E2E2' stroke-opacity='0.5'/>
+<line x1='330' y1='28' x2='330' y2='170' stroke='#E4E2E2' stroke-opacity='0.5'/>
+<circle cx='247.5' cy='71' r='40' fill='none' stroke='#FB8C00' stroke-width='5' mask='url(#ring)'/>
+<path d='M247.5 20c-1 4-8 8-8 15a8 8 0 0 0 16 0c0-4-2-6-3-8 0 3-2 5-4 5 1-4 0-8-1-12z' fill='#FB8C00'/>
+<text x='82.5' y='79' font-family='"Segoe UI", Ubuntu, sans-serif' text-anchor='middle' font-weight='700' font-size='28' fill='#151515'>477</text><text x='82.5' y='124' font-family='"Segoe UI", Ubuntu, sans-serif' text-anchor='middle' font-weight='400' font-size='14' fill='#151515'>Total Contributions</text><text x='82.5' y='146' font-family='"Segoe UI", Ubuntu, sans-serif' text-anchor='middle' font-size='12' fill='#464646'>Oct 8, 2024 - Present</text>
+<text x='247.5' y='79' font-family='"Segoe UI", Ubuntu, sans-serif' text-anchor='middle' font-weight='700' font-size='28' fill='#151515'>13</text><text x='247.5' y='136' font-family='"Segoe UI", Ubuntu, sans-serif' text-anchor='middle' font-weight='700' font-size='14' fill='#FB8C00'>Current Streak</text><text x='247.5' y='161' font-family='"Segoe UI", Ubuntu, sans-serif' text-anchor='middle' font-size='12' fill='#464646'>Nov 30 - Dec 12</text>
+<text x='412.5' y='79' font-family='"Segoe UI", Ubuntu, sans-serif' text-anchor='middle' font-weight='700' font-size='28' fill='#151515'>13</text><text x='412.5' y='124' font-family='"Segoe UI", Ubuntu, sans-serif' text-anchor='middle' font-weight='400' font-size='14' fill='#151515'>Longest Streak</text><text x='412.5' y='146' font-family='"Segoe UI", Ubuntu, sans-serif' text-anchor='middle' font-size='12' fill='#464646'>Nov 30 - Dec 12</text>
+</svg>
